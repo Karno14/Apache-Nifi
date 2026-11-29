@@ -1,0 +1,14 @@
+# Docker WSL virtual disk & local backups (DO NOT COMMIT)
+DockerDesktopWSL/
+conf_backup/
+*.vhdx
+
+# Local browser snapshots
+*.html
+*_files/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
